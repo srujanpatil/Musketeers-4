@@ -7,6 +7,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { HeaderStats } from './components/HeaderStats';
 import { ItineraryList } from './components/ItineraryList';
 import { ReportModal } from './components/ReportModal';
@@ -547,6 +548,7 @@ export default function App() {
           onSubmit={handleSubmitReport}
         />
       )}
+      <Analytics />
       </div>
     </div>
   );
